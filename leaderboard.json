@@ -1,5 +1,13 @@
 {
   "serverName": "The Ghost Community",
-  "updatedAt": "2026-12-02T01:02:56Z",
-  "entries": []
+  "updatedAt": "2026-12-02T01:42:02Z",
+  "entries": [
+    {
+      "rank": 1,
+      "name": "@Woozypoet6595",
+      "messages": 5,
+      "level": 1,
+      "avatar": "https://cdn.discordapp.com/avatars/1516119617980989466/e5270d192b30fabc17b83d62f83cc39b.png?size=128"
+    }
+  ]
 }
