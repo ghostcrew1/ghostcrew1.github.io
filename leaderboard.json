@@ -1,12 +1,12 @@
 {
   "serverName": "The Ghost Community",
-  "updatedAt": "2026-12-05T02:17:16Z",
+  "updatedAt": "2026-12-05T02:26:13Z",
   "entries": [
     {
       "rank": 1,
       "name": "@Ghost",
-      "messages": 23,
-      "level": 2,
+      "messages": 32,
+      "level": 3,
       "avatar": "https://cdn.discordapp.com/avatars/1516119617980989466/5fbb7c1b0badb5b6c9c767a1548a32c1.png?size=128"
     }
   ]
