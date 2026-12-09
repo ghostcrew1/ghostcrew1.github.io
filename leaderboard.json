@@ -1,6 +1,6 @@
 {
   "serverName": "The Ghost Community",
-  "updatedAt": "2026-12-09T03:25:52Z",
+  "updatedAt": "2026-12-09T03:53:50Z",
   "entries": [
     {
       "rank": 1,
@@ -24,6 +24,13 @@
     },
     {
       "rank": 4,
+      "name": "@Mark A Evans",
+      "messages": 1,
+      "level": 0,
+      "avatar": "https://cdn.discordapp.com/avatars/1329491410872700979/e5778b6bbbc9bd424668d0e7a8a3954f.png?size=128"
+    },
+    {
+      "rank": 5,
       "name": "@snackbreak2247",
       "messages": 1,
       "level": 0,
