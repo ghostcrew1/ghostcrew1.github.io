@@ -1,11 +1,11 @@
 {
   "serverName": "The Ghost Community",
-  "updatedAt": "2026-12-09T03:53:50Z",
+  "updatedAt": "2026-12-10T21:52:59Z",
   "entries": [
     {
       "rank": 1,
       "name": "@Ghost",
-      "messages": 111,
+      "messages": 112,
       "level": 6,
       "avatar": "https://cdn.discordapp.com/avatars/1516119617980989466/5fbb7c1b0badb5b6c9c767a1548a32c1.png?size=128"
     },
@@ -18,23 +18,50 @@
     },
     {
       "rank": 3,
+      "name": "@snackbreak2247",
+      "messages": 2,
+      "level": 0,
+      "avatar": "https://cdn.discordapp.com/avatars/1572421845968224266/5ab403b5b8abd497e99c257b54e0cb11.png?size=128"
+    },
+    {
+      "rank": 4,
       "name": "1205935037166391307",
       "messages": 1,
       "level": 0
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "name": "847805920804208661",
+      "messages": 1,
+      "level": 0
+    },
+    {
+      "rank": 6,
+      "name": "@Clôckitgirlys",
+      "messages": 1,
+      "level": 0,
+      "avatar": "https://cdn.discordapp.com/avatars/1580357209202888727/ab0afa324448ab21817a7f6d1956e42e.png?size=128"
+    },
+    {
+      "rank": 7,
       "name": "@Mark A Evans",
       "messages": 1,
       "level": 0,
       "avatar": "https://cdn.discordapp.com/avatars/1329491410872700979/e5778b6bbbc9bd424668d0e7a8a3954f.png?size=128"
     },
     {
-      "rank": 5,
-      "name": "@snackbreak2247",
+      "rank": 8,
+      "name": "@Vedant Chitre",
       "messages": 1,
       "level": 0,
-      "avatar": "https://cdn.discordapp.com/avatars/1572421845968224266/5ab403b5b8abd497e99c257b54e0cb11.png?size=128"
+      "avatar": "https://cdn.discordapp.com/avatars/1014828231741943848/b11b41713fdf4e7055bbc8310bf227a4.png?size=128"
+    },
+    {
+      "rank": 9,
+      "name": "@⋆౨ৎ˚⟡˖ ࣪",
+      "messages": 1,
+      "level": 0,
+      "avatar": "https://cdn.discordapp.com/avatars/1566373557263409203/055074c25c21666e4ce17ec83059a952.png?size=128"
     }
   ]
 }
