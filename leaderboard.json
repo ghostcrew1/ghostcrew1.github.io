@@ -1,6 +1,6 @@
 {
   "serverName": "The Ghost Community",
-  "updatedAt": "2026-12-10T22:59:45Z",
+  "updatedAt": "2026-12-13T02:38:41Z",
   "entries": [
     {
       "rank": 1,
@@ -37,27 +37,34 @@
     },
     {
       "rank": 6,
+      "name": "@Canute",
+      "messages": 1,
+      "level": 0,
+      "avatar": "https://cdn.discordapp.com/avatars/952220995161309284/65c14cc8b0ebb76ad9994cb8486d02dc.png?size=128"
+    },
+    {
+      "rank": 7,
       "name": "@Clôckitgirlys",
       "messages": 1,
       "level": 0,
       "avatar": "https://cdn.discordapp.com/avatars/1580357209202888727/ab0afa324448ab21817a7f6d1956e42e.png?size=128"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "@Mark A Evans",
       "messages": 1,
       "level": 0,
       "avatar": "https://cdn.discordapp.com/avatars/1329491410872700979/e5778b6bbbc9bd424668d0e7a8a3954f.png?size=128"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "@Vedant Chitre",
       "messages": 1,
       "level": 0,
       "avatar": "https://cdn.discordapp.com/avatars/1014828231741943848/b11b41713fdf4e7055bbc8310bf227a4.png?size=128"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "@⋆౨ৎ˚⟡˖ ࣪",
       "messages": 1,
       "level": 0,
