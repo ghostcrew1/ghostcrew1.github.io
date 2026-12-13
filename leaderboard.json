@@ -1,6 +1,6 @@
 {
   "serverName": "The Ghost Community",
-  "updatedAt": "2026-12-13T03:13:54Z",
+  "updatedAt": "2026-12-13T03:29:17Z",
   "entries": [
     {
       "rank": 1,
@@ -39,7 +39,8 @@
       "rank": 6,
       "name": "@Canute",
       "messages": 1,
-      "level": 0
+      "level": 0,
+      "avatar": "https://cdn.discordapp.com/avatars/952220995161309284/65c14cc8b0ebb76ad9994cb8486d02dc.png?size=128"
     },
     {
       "rank": 7,
