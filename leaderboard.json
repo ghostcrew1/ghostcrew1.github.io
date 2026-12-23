@@ -1,11 +1,11 @@
 {
   "serverName": "The Ghost Community",
-  "updatedAt": "2026-12-15T18:29:50Z",
+  "updatedAt": "2026-12-23T21:36:32Z",
   "entries": [
     {
       "rank": 1,
       "name": "@Ghost",
-      "messages": 150,
+      "messages": 157,
       "level": 7,
       "avatar": "https://cdn.discordapp.com/avatars/1516119617980989466/5fbb7c1b0badb5b6c9c767a1548a32c1.png?size=128"
     },
@@ -14,7 +14,7 @@
       "name": "@I’m_not_here :/",
       "messages": 8,
       "level": 1,
-      "avatar": "https://cdn.discordapp.com/avatars/1531650074369851463/5fded1080ed535ff3da2e53439d11ccc.png?size=128"
+      "avatar": "https://cdn.discordapp.com/avatars/1531650074369851463/6706e90536c7e400ca82fd9559c4fe40.png?size=128"
     },
     {
       "rank": 3,
@@ -31,44 +31,43 @@
     },
     {
       "rank": 5,
-      "name": "847805920804208661",
+      "name": "1346373264129261589",
       "messages": 1,
       "level": 0
     },
     {
       "rank": 6,
+      "name": "847805920804208661",
+      "messages": 1,
+      "level": 0
+    },
+    {
+      "rank": 7,
       "name": "@Canute",
       "messages": 1,
       "level": 0,
       "avatar": "https://cdn.discordapp.com/avatars/952220995161309284/74cdfbec284ed06cb57982cc3ed1d71e.png?size=128"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "@Clôckitgirlys",
       "messages": 1,
       "level": 0,
       "avatar": "https://cdn.discordapp.com/avatars/1580357209202888727/ab0afa324448ab21817a7f6d1956e42e.png?size=128"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "name": "@Ems",
+      "messages": 1,
+      "level": 0,
+      "avatar": "https://cdn.discordapp.com/avatars/1380392419501015090/26a3582cd7486b022e65b6d9004b858b.png?size=128"
+    },
+    {
+      "rank": 10,
       "name": "@Mark A Evans",
       "messages": 1,
       "level": 0,
       "avatar": "https://cdn.discordapp.com/avatars/1329491410872700979/e5778b6bbbc9bd424668d0e7a8a3954f.png?size=128"
-    },
-    {
-      "rank": 9,
-      "name": "@ProBro",
-      "messages": 1,
-      "level": 0,
-      "avatar": "https://cdn.discordapp.com/embed/avatars/4.png"
-    },
-    {
-      "rank": 10,
-      "name": "@⋆౨ৎ˚⟡˖ ࣪",
-      "messages": 1,
-      "level": 0,
-      "avatar": "https://cdn.discordapp.com/avatars/1566373557263409203/055074c25c21666e4ce17ec83059a952.png?size=128"
     }
   ]
 }
